@@ -1,0 +1,4 @@
+flask
+stripe
+requests
+python-telegram-bot==20.0
